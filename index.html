@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YB Elec - Gestió d'incidències tècniques</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="logo.JPEG" alt="Logotip YB Elec" class="company-logo">
+        
+        <div class="header-text">
+            <h1>YB Elec</h1>
+            <p>C/ del Roure 45, 08015 Barcelona | NIF: B-98765432</p>
+            <p>Tel: 93 987 65 43 | suport@YB Elec.cat</p>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <a href="#">Inici</a>
+    <a href="#">Tarifes</a>
+    <a href="#">Qui som</a>
+    <a href="#">Contacte</a>
+    <a href="#" class="active">Envia la teva incidència</a>
+</nav>
+
+<main class="container">
+    <section class="form-card">
+        <h2>Formulari de recepció d'avaries</h2>
+        <form>
+            <fieldset>
+                <legend>1. Dades del client</legend>
+                <label>Nom complet:</label>
+                <input type="text" placeholder="Ex: Joan Garcia" required>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Correu electrònic:</label>
+                        <input type="email" placeholder="correu@exemple.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telèfon:</label>
+                        <input type="tel" placeholder="600 000 000" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Identificació de l'equip</legend>
+                <label>Marca / Model:</label>
+                <input type="text" placeholder="Ex: HP Pavilion 15-dw" required>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Sistema Operatiu (S.O.):</label>
+                        <select>
+                            <option>Windows</option>
+                            <option>Linux</option>
+                            <option>macOS</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Tipus d'equip:</label>
+                        <select>
+                            <option>Sobretaula</option>
+                            <option>Portàtil</option>
+                            <option>Servidor</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label class="label-margin">Components a revisar (selecció múltiple):</label>
+                <div class="checkbox-grid">
+                    <label><input type="checkbox"> Disc dur / SSD</label>
+                    <label><input type="checkbox"> Memòria RAM</label>
+                    <label><input type="checkbox"> Processador (CPU)</label>
+                    <label><input type="checkbox"> Placa base</label>
+                    <label><input type="checkbox"> Font d'alimentació</label>
+                    <label><input type="checkbox"> Targeta gràfica</label>
+                    <label><input type="checkbox"> Pantalla</label>
+                    <label><input type="checkbox"> Refrigeració</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Detalls de l'Avaria</legend>
+                <label>Símptomes (què fa l'equip?):</label>
+                <textarea rows="3" placeholder="Descripció del problema..." required></textarea>
+                
+                <label>Senyals acústics (beeps) o missatges d'error:</label>
+                <textarea rows="2" placeholder="Ex: Missatge de error de el component"></textarea>
+                
+                <label>Darrera acció realitzada abans de l'error:</label>
+                <textarea rows="2" placeholder="Ex: Actualització de drivers..."></textarea>
+
+                <label>Urgència:</label>
+                <select class="select-urgencia">
+                    <option>Baixa</option>
+                    <option>Mitjana</option>
+                    <option>Alta </option>
+                </select>
+            </fieldset>
+
+            <div class="center-btn">
+                <button type="submit">📜 Enviar incidència</button>
+            </div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-info">
+            <p><strong>Horari d'atenció:</strong> Dilluns a Divendres, 09:00h - 18:00h</p>
+            <p class="socials">🔵 Facebook | 📸 Instagram | 💼 LinkedIn</p>
+        </div>
+        <div class="footer-legal">
+            <p><a href="#">Política de privacitat (LOPD)</a> | <a href="#">Avís legal</a></p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
